@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Project 4</title>
+</head>
+<body>
+  <h2 id="counter">0</h2>
+  <button onclick="increase()">+</button>
+  <button onclick="decrease()">-</button>
+
+  <script>
+    let count = 0;
+
+    function increase() {
+      count++;
+      document.getElementById("counter").textContent = count;
+    }
+
+    function decrease() {
+      count--;
+      document.getElementById("counter").textContent = count;
+    }
+  </script>
+</body>
+</html>
